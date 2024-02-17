@@ -1,5 +1,3 @@
-# Einrichtungsleitfaden für SmartFitAI
-
 Willkommen beim SmartFitAI-Projekt! Dieser Leitfaden wird dir dabei helfen, dein System für die Entwicklung mit SmartFitAI einzurichten.
 
 ## Voraussetzungen
