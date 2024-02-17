@@ -21,7 +21,7 @@ Um loszulegen und zur Entwicklung von SmartFitAI beizutragen, solltest du die fo
 2. **Abhängigkeiten installieren:** Setze dein Python-Umgebung auf und installiere alle erforderlichen Pakete.
 3. **Entwicklungsmodus starten:** Führe `main.py` aus, um die App zu starten und erste Tests durchzuführen.
 
-Eine detaillierte Anleitung zum Setup findest du in unserem [Einrichtungsleitfaden](#).
+Eine detaillierte Anleitung zum Setup findest du in unserem [Einrichtungsleitfaden](https://github.com/FachinformatikerLabs/SmartFitAI/wiki/Einrichtungsleitfaden).
 
 ### Verwendung von Supabase
 Supabase wird für die Authentifizierung und später auch als Backend-Datenbankdienst verwendet. Lerne, wie du Supabase in unser Projekt integrierst und effektiv nutzt.
