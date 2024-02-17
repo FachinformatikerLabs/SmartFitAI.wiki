@@ -24,17 +24,17 @@ Um loszulegen und zur Entwicklung von SmartFitAI beizutragen, solltest du die fo
 Eine detaillierte Anleitung zum Setup findest du in unserem [Einrichtungsleitfaden](https://github.com/FachinformatikerLabs/SmartFitAI/wiki/Einrichtungsleitfaden).
 
 ### Verwendung von Supabase
-Supabase wird für die Authentifizierung und später auch als Backend-Datenbankdienst verwendet. Lerne, wie du Supabase in unser Projekt integrierst und effektiv nutzt.
+Supabase wird für die Authentifizierung und später auch als Backend-Datenbankdienst verwendet. Lerne, wie du [Supabase](https://supabase.com/docs) in unser Projekt integrierst und effektiv nutzt.
 
 ## Richtlinien und Best Practices
 Um die hohe Qualität und Wartbarkeit unseres Codes zu sichern, haben wir Richtlinien und Best Practices entwickelt:
 
-- **Code-Stil:** Folge unserem Styleguide, um konsistenten und lesbaren Code zu schreiben.
+- **Code-Stil:** Folge unserem [Styleguide](https://github.com/FachinformatikerLabs/SmartFitAI/wiki/Python-Styleguide-f%C3%BCr-SmartFitAI), um konsistenten und lesbaren Code zu schreiben.
 - **Commit-Nachrichten:** Nutze unser [Commit-Message-Format](https://conventional-emoji-commits.site) für eine klare Historie.
-- **Testverfahren:** Befolge unsere Teststandards, um die Zuverlässigkeit der App zu sichern.
+- **Testverfahren:** Befolge unsere [Teststandards](https://github.com/FachinformatikerLabs/SmartFitAI/wiki/Teststandards), um die Zuverlässigkeit der App zu sichern.
 
 ## FAQs
-Hier beantworten wir häufig gestellte Fragen rund um die Entwicklung und Nutzung von SmartFitAI.
+Hier beantworten wir [häufig gestellte Fragen](https://github.com/FachinformatikerLabs/SmartFitAI/discussions/categories/faq-s) rund um die Entwicklung und Nutzung von SmartFitAI.
 
 ## Kontaktinformationen
 Bei Fragen oder für direktes Feedback, hier sind die Kontakte unseres Kernteams:
