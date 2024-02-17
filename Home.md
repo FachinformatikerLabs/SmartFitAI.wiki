@@ -30,7 +30,7 @@ Supabase wird für die Authentifizierung und später auch als Backend-Datenbankd
 Um die hohe Qualität und Wartbarkeit unseres Codes zu sichern, haben wir Richtlinien und Best Practices entwickelt:
 
 - **Code-Stil:** Folge unserem Styleguide, um konsistenten und lesbaren Code zu schreiben.
-- **Commit-Nachrichten:** Nutze unser Commit-Message-Format für eine klare Historie.
+- **Commit-Nachrichten:** Nutze unser [Commit-Message-Format](https://conventional-emoji-commits.site) für eine klare Historie.
 - **Testverfahren:** Befolge unsere Teststandards, um die Zuverlässigkeit der App zu sichern.
 
 ## FAQs
@@ -41,26 +41,24 @@ Bei Fragen oder für direktes Feedback, hier sind die Kontakte unseres Kernteams
 
 ### Projektmanagement
 - **Dennis Ollhoff - Technischer Leiter**
-  - Slack: [@Dennis](#)
-  - GitHub: [@DennisGitHub](#)
+  - GitHub: [@nyxb(#)
 - **Danny Mohr - Entwickler**
-  - Slack: [@Danny](#)
-  - GitHub: [@DannyGitHub](#)
+  - GitHub: [@Wab00se](https://github.com/Wab00se)
 
 ### Entwicklerteam
 - **Kien Huy Hang - Entwickler**
-  - Slack: [@Kien](#)
-  - GitHub: [@KienGitHub](#)
+  - GitHub: [@ ThreshOffTheBoatb](https://github.com/ThreshOffTheBoat)
 - **Tobias Engbroks - Entwickler**
-  - Slack: [@Tobias](#)
-  - GitHub: [@TobiasGitHub](#)
+  - GitHub: [@Tobiengb](https://github.com/Tobiengb)
+- **Benjamin Ellerbrock - Entwickler**
+  - GitHub: [@Ben-Ell](https://github.com/Ben-Ell)
 
 ---
 
 ## Mitwirken am Wiki
-Dein Beitrag ist uns wichtig! Wenn du Inhalte hinzufügen oder aktualisieren möchtest, folge bitte unseren [Richtlinien für Wiki-Beiträge](#).
+Dein Beitrag ist uns wichtig! Wenn du Inhalte hinzufügen oder aktualisieren möchtest, folge bitte unseren [Richtlinien für Wiki-Beiträge](https://github.com/FachinformatikerLabs/SmartFitAI/wiki/Richtlinien-f%C3%BCrs-Wiki%E2%80%90Editing).
 
 ## Feedback
-Dein Feedback hilft uns, SmartFitAI zu verbessern. Teile deine Ideen und Vorschläge im [Diskussionsteil](#) unseres Repositories.
+Dein Feedback hilft uns, SmartFitAI zu verbessern. Teile deine Ideen und Vorschläge im [Diskussionsteil](https://github.com/FachinformatikerLabs/SmartFitAI/discussions/categories/faq-s) unseres Repositories.
 
-*Letzte Aktualisierung: [Datum der letzten Aktualisierung einfügen]*
+*Letzte Aktualisierung: 17. Februar 2024*
