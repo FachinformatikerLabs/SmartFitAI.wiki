@@ -59,6 +59,6 @@ Bei Fragen oder für direktes Feedback, hier sind die Kontakte unseres Kernteams
 Dein Beitrag ist uns wichtig! Wenn du Inhalte hinzufügen oder aktualisieren möchtest, folge bitte unseren [Richtlinien für Wiki-Beiträge](https://github.com/FachinformatikerLabs/SmartFitAI/wiki/Richtlinien-f%C3%BCrs-Wiki%E2%80%90Editing).
 
 ## Feedback
-Dein Feedback hilft uns, SmartFitAI zu verbessern. Teile deine Ideen und Vorschläge im [Diskussionsteil](https://github.com/FachinformatikerLabs/SmartFitAI/discussions/categories/faq-s) unseres Repositories.
+Dein Feedback hilft uns, SmartFitAI zu verbessern. Teile deine Ideen und Vorschläge im [Diskussionsteil](https://github.com/FachinformatikerLabs/SmartFitAI/discussions) unseres Repositories.
 
 *Letzte Aktualisierung: 17. Februar 2024*
