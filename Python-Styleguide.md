@@ -28,7 +28,7 @@ Vermeide unnötige Leerzeichen in den folgenden Situationen:
 
 ## Kommentare
 
-Kommentare sollten klar, präzise und hilfreich sein. Sie sind in Englisch zu schreiben und sollten dazu dienen, den Code zu klären, indem sie Absichten, Komplexität oder wichtige Details erklären.
+Kommentare sollten klar, präzise und hilfreich sein. Sie sind in Deutsch zu schreiben und sollten dazu dienen, den Code zu klären, indem sie Absichten, Komplexität oder wichtige Details erklären.
 
 - **Blockkommentare**: Nutze Blockkommentare für Erklärungen von Codeblöcken und mehrzeilige Beschreibungen. Sie sollten mit einem `#` und einem einzelnen Leerzeichen beginnen.
 - **Inline-Kommentare**: Benutze sie sparsam und nur, wenn sie den Code klarer machen.
