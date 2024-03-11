@@ -1,0 +1,63 @@
+# Zusätzliche Aufgaben zum Projekt
+
+## In diesem Abschnitt werden die zusätzlich gestellten Aufgaben dargestellt
+
+### **Schnellzugriff**
+- [Business Cases](#business-cases)
+- [Klassendiagramme](#zwei-klassendiagramme)
+- [Sequenzdiagramm](#Sequenzdiagramm)
+- [Programmablaufplan (PAP)](#pap)
+- [Rekursion](#rekursion)
+- [SQL Einbindung](#Zugriff-auf-SQL-Datenbank)
+
+### Business Cases
+- **Case 1**: 
+
+  Ein neuer Nutzer ist auf die App aufmerksam geworden und möchte sich neu registrieren. Dabei möchte er zunächst nur wenig persönliche Angaben machen
+
+- **Case 2**:
+
+  Bei einem Nutzer wurde eine Lebensmittelallergie auf Milchprodukte festgestellt. Er möchte dies in seinen Profildaten speichern, damit er nur Rezepte angezeigt bekommt, die keine Milchprodukte enthalten, bzw. Alternativen angegeben sind.
+
+- **Case 3**:
+
+  Ein Nutzer durchstöbert seinen Kühlschrank und findet dabei einige Zutaten. Er möchte sich daher Gerichte Anzeigen lassen, die die entsprechenden Zutaten enthalten.
+
+
+
+### Zwei Klassendiagramme:
+Klassendiagramme zu den Klassen Rezept, Benutzer und Nährwert
+
+
+![Klassendiagramme SmartFitAI](https://github.com/FachinformatikerLabs/SmartFitAI/assets/138661093/933722f5-9d93-427f-a85d-5e63d3ead690)
+
+
+### Sequenzdiagramm:
+
+
+........
+
+
+### PAP:
+![PAP](https://github.com/FachinformatikerLabs/SmartFitAI/assets/138661093/6de8b854-435d-463d-9284-6cf5d729e06e)
+
+### Rekursion:
+
+
+........
+
+
+### Zugriff auf SQL Datenbank:
+
+Zur Speicherung der Userdaten wird eine SQL Datenbank auf Supabase genutzt.
+
+![SQL-Datenbank](https://github.com/FachinformatikerLabs/SmartFitAI/assets/138661093/652502cf-07c0-4374-96ea-b0ae0ad961dc)
+
+Überblick über die einzelnen Elemente der Datenbank:
+
+![SQL Overview](https://github.com/FachinformatikerLabs/SmartFitAI/assets/138661093/d5578e9c-dc67-4cf2-8d4b-9d2948694694)
+
+
+**Soon**
+Rezepte in der Datenbank
+
