@@ -58,6 +58,6 @@ Zur Speicherung der Userdaten wird eine SQL Datenbank auf Supabase genutzt.
 ![SQL Overview](https://github.com/FachinformatikerLabs/SmartFitAI/assets/138661093/d5578e9c-dc67-4cf2-8d4b-9d2948694694)
 
 
-**Soon**
 Rezepte in der Datenbank
 
+![smartfit sql architecture](https://github.com/FachinformatikerLabs/SmartFitAI/assets/144609374/95d84d1f-fa4b-42e3-b796-e795e848ccb1)
