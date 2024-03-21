@@ -32,6 +32,11 @@ Klassendiagramme zu den Klassen Rezept, Benutzer und Nährwert
 ![Klassendiagramme SmartFitAI](https://github.com/FachinformatikerLabs/SmartFitAI/assets/138661093/933722f5-9d93-427f-a85d-5e63d3ead690)
 
 
+### Struktogramm (Login):
+![DarkFitAI](https://github.com/FachinformatikerLabs/SmartFitAI/assets/158026317/bfba164e-bab6-4709-8097-d9490fe79fdb)
+
+
+
 ### Sequenzdiagramm:
 
 
