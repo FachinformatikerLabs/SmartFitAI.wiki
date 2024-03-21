@@ -5,7 +5,7 @@
 ### **Schnellzugriff**
 - [Business Cases](#business-cases)
 - [Klassendiagramme](#zwei-klassendiagramme)
-- [Struktogramm](#struktogramm)
+- [Struktogramm](#struktogramm-login)
 - [Sequenzdiagramm](#Sequenzdiagramm)
 - [Programmablaufplan (PAP)](#pap)
 - [Rekursion](#rekursion)
