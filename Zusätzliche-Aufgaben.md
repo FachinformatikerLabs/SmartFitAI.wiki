@@ -10,6 +10,7 @@
 - [Programmablaufplan (PAP)](#pap)
 - [Rekursion](#rekursion)
 - [SQL Einbindung](#Zugriff-auf-SQL-Datenbank)
+- [AWS S3 Bucket](#Speicher-für-Rezeptbilder)
 
 ### Business Cases
 - **Case 1**: 
@@ -67,3 +68,8 @@ Rezepte in der Datenbank
 
 ![recipestable](https://github.com/FachinformatikerLabs/SmartFitAI/assets/144609374/871c26f6-30a7-4b59-8602-e48c45471495)
 
+### AWS S3 Bucket
+
+Zum speichern von Rezeptbildern wurde ein AWS S3 Bucket eingerichtet in Supabase
+
+![s3bucket](https://github.com/FachinformatikerLabs/SmartFitAI/assets/144609374/9d2da173-0483-4cd7-8ed4-9a07be111c99)
