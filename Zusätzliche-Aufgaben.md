@@ -50,9 +50,9 @@ Klassendiagramme zu den Klassen Rezept, Benutzer und Nährwert
 
 ### Rekursion:
 
+Für die Rekursion haben wir uns überlegt beim Logout einen Countdown aufzurufen der ausgibt "App wird in x Sekunden geschlossen"
 
-........
-
+![rekursion](https://github.com/FachinformatikerLabs/SmartFitAI/assets/144609374/d0abf66f-dbef-4064-ae34-0cc53cbd43d7)
 
 ### Zugriff auf SQL Datenbank:
 
