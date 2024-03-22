@@ -58,6 +58,8 @@ Klassendiagramme zu den Klassen Rezept, Benutzer und Nährwert
 
 Zur Speicherung der Userdaten wird eine SQL Datenbank auf Supabase genutzt.
 
+![SQLbefehle](https://github.com/FachinformatikerLabs/SmartFitAI/assets/144609374/25e637e1-e430-4bf9-a045-be4197b0c864)
+
 ![SQL-Datenbank](https://github.com/FachinformatikerLabs/SmartFitAI/assets/138661093/652502cf-07c0-4374-96ea-b0ae0ad961dc)
 
 Überblick über die einzelnen Elemente der Datenbank:
