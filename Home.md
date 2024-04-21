@@ -47,7 +47,7 @@ Bei Fragen oder für direktes Feedback, hier sind die Kontakte unseres Kernteams
 
 ### Entwicklerteam
 - **Kien Huy Hang - Entwickler**
-  - GitHub: [@ ThreshOffTheBoatb](https://github.com/ThreshOffTheBoat)
+  - GitHub: [@ ThreshOffTheBoat](https://github.com/ThreshOffTheBoat)
 - **Tobias Engbroks - Entwickler**
   - GitHub: [@Tobiengb](https://github.com/Tobiengb)
 - **Benjamin Ellerbrock - Entwickler**
