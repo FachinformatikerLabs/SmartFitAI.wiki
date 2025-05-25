@@ -1,7 +1,7 @@
-# Willkommen zum SmartFitAI Wiki!
+# Willkommen zum Projekt 3D Print Automation und Preisrechner
 
 ## Über dieses Wiki
-Das SmartFitAI Wiki ist die zentrale Sammelstelle für alle Informationen, Ressourcen und Dokumentationen, die für die Entwicklung und den Betrieb unserer App benötigt werden. Hier findest du alles Wesentliche – von technischen Anleitungen bis hin zu Projektstandards und Verfahrensanweisungen.
+Das 3D Print Automation und Preisrechner Wiki ist die zentrale Sammelstelle für alle Informationen, Ressourcen und Dokumentationen, die für die Entwicklung und den Betrieb unserer App benötigt werden. Hier findest du alles Wesentliche – von technischen Anleitungen bis hin zu Projektstandards und Verfahrensanweisungen.
 
 ## Schnellzugriff
 - [Projektübersicht](#projektübersicht)
@@ -12,7 +12,7 @@ Das SmartFitAI Wiki ist die zentrale Sammelstelle für alle Informationen, Resso
 - [Kontaktinformationen](#kontaktinformationen)
 
 ## Projektübersicht
-SmartFitAI ist eine innovative App, die personalisierte Ernährungs- und Fitnesspläne mit Unterstützung von KI bereitstellt. Unsere Mission ist es, Nutzern dabei zu helfen, ihre Gesundheits- und Fitnessziele durch maßgeschneiderte Empfehlungen und interaktive Features zu erreichen. Mit SmartFitAI bringen wir die Kraft der Künstlichen Intelligenz in die Hände unserer Nutzer, um sie auf ihrem Weg zu einem gesünderen Lebensstil zu unterstützen.
+3D Print Automation und Preisrechner ist eine Desktop-Anwendung, die entwickelt wurde, um die Effizienz und Wirtschaftlichkeit von 3D-Druckprozessen zu revolutionieren. Unsere Mission ist es, Anwendern eine präzise Kostenkalkulation für jeden Druckauftrag zu ermöglichen und gleichzeitig durch intelligente G-Code-Automatisierung die Serienfertigung zu optimieren. Mit PrintCost & AutoBatch 3D bringen wir detaillierte Kostenkontrolle und automatisierte Prozessabläufe direkt auf den Desktop, um den 3D-Druck zugänglicher, planbarer und produktiver zu gestalten.
 
 ## Setup und Installation
 Um loszulegen und zur Entwicklung von SmartFitAI beizutragen, solltest du die folgenden Schritte durchführen:
